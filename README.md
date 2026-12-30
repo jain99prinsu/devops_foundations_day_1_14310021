@@ -110,3 +110,6 @@ Yevgeniy (Jim) Brikman - Engineering and Computer Science Expert | Co-founder of
 
 [lil-course-url]: https://www.linkedin.com/learning/devops-foundations-day-1-deploy-and-ship-software/what-you-ll-be-building-in-this-course?u=104
 [lil-thumbnail-url]: https://media.licdn.com/dms/image/v2/D560DAQEDE760mbefpw/learning-public-crop_675_1200/B56aDacP8UIEAY-/0/1790371234203?e=2147483647&v=beta&t=QtF4Zy4Lw38bAoY-mjKuYJXz1jfdDx0q7vb7qbzfwPY
+
+# steps it takes to run the app: 
+for example, install Node.js, npm install, npm start.
